@@ -8,7 +8,7 @@
   "distribution": "portable",
   "upstream": {
     "product": "chromium",
-    "version": "158.0.8127.37",
+    "version": "160.0.8195.45",
     "channel": "stable"
   },
   "targets": [
